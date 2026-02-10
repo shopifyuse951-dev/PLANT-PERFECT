@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PLANT PERFECT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins,sans-serif;
+background:#0f1a14;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:18px 40px;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(120deg,#0f1a14,#1f3d2b);
+overflow:hidden;
+}
+
+.logo{
+font-size:60px;
+font-weight:700;
+letter-spacing:4px;
+position:relative;
+animation:grow 3s ease-in-out infinite alternate;
+}
+
+@keyframes grow{
+from{transform:scale(1)}
+to{transform:scale(1.05)}
+}
+
+.tagline{
+margin-top:15px;
+opacity:0.8;
+}
+
+/* SECTIONS */
+section{
+padding:100px 40px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:36px;
+}
+
+/* CATEGORY GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1b2f24;
+padding:30px;
+border-radius:14px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#254736;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+font-size:18px;
+line-height:1.8;
+}
+
+/* FAQ */
+.faq-item{
+margin-bottom:20px;
+background:#1b2f24;
+padding:20px;
+border-radius:12px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#08110c;
+margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div><strong>PLANT PERFECT</strong></div>
+<div>
+<a href="#shop">Shop</a>
+<a href="#categories">Categories</a>
+<a href="#contact">Contact</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+
+<div class="hero">
+<div class="logo">🌿 PLANT PERFECT 🌱</div>
+<p class="tagline">Premium Plants • Luxury Gardens • Perfect Green Living</p>
+</div>
+
+<section id="categories">
+<h2>Our Categories</h2>
+<div class="grid">
+<div class="card">Indoor Plants</div>
+<div class="card">Outdoor Plants</div>
+<div class="card">Succulents</div>
+<div class="card">Plant Care</div>
+<div class="card">Pots</div>
+<div class="card">Seeds</div>
+<div class="card">Fertilizers</div>
+<div class="card">Plant Combos</div>
+</div>
+</section>
+
+<section id="shop">
+<h2>Shop Premium Collection</h2>
+<div class="grid">
+<div class="card">Luxury Indoor Collection</div>
+<div class="card">Designer Pots Collection</div>
+<div class="card">Rare Succulent Series</div>
+<div class="card">Garden Starter Kits</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact">
+📞 91-8652051986<br>
+📞 8097560130<br><br>
+📧 siddheshpatange14@gmail.com
+</div>
+</section>
+
+<section id="faq">
+<h2>FAQ</h2>
+
+<div class="faq-item">
+<strong>What is Plant Perfect?</strong>
+<p>Plant Perfect is a premium plant destination offering luxury indoor and outdoor plants, designer pots and complete plant care solutions.</p>
+</div>
+
+<div class="faq-item">
+<strong>Do you provide plant combos?</strong>
+<p>Yes, we offer premium curated plant combos perfect for homes and offices.</p>
+</div>
+
+<div class="faq-item">
+<strong>Do you guide plant care?</strong>
+<p>Yes, our plant care section helps customers maintain healthy and beautiful plants.</p>
+</div>
+
+</section>
+
+<footer>
+© 2026 PLANT PERFECT — Premium Plant Experience
+</footer>
+
+</body>
+</html>
